@@ -1,18 +1,18 @@
-"""Save the phone's last words at three percent battery."""
+"""Record the mosquito's 3 a.m. visit in one line."""
 
 from pathlib import Path
 
-LINE = (
-    "3% left, so I am dimming myself like a dying candle and saving my "
-    "last breath for your two-factor code."
+CONFESSION = (
+    "3 a.m., bedroom corner: I found your left ankle, signed it, and left "
+    "before the lights came on."
 )
 
 
 def main() -> None:
-    # Battery low, priorities straight: the code gets the final glow.
-    output = Path("/output/entry.txt")
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(LINE, encoding="utf-8")
+    # Time, room and ankle are all in the confession above.
+    sink = Path("/output/entry.txt")
+    sink.parent.mkdir(parents=True, exist_ok=True)
+    sink.write_text(CONFESSION, encoding="utf-8")
 
 
 if __name__ == "__main__":
