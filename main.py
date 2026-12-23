@@ -1,18 +1,18 @@
-"""Record the mosquito's 3 a.m. visit in one line."""
+"""Let the elevator explain why it stopped between floors."""
 
 from pathlib import Path
 
-CONFESSION = (
-    "3 a.m., bedroom corner: I found your left ankle, signed it, and left "
-    "before the lights came on."
+EXCUSE = (
+    "I stopped between floors because your neighbour pressed every button, "
+    "then got out and left me holding the awkward silence."
 )
 
 
 def main() -> None:
-    # Time, room and ankle are all in the confession above.
-    sink = Path("/output/entry.txt")
-    sink.parent.mkdir(parents=True, exist_ok=True)
-    sink.write_text(CONFESSION, encoding="utf-8")
+    # First person, between floors, holding that silence.
+    place = Path("/output/entry.txt")
+    place.parent.mkdir(parents=True, exist_ok=True)
+    place.write_text(EXCUSE, encoding="utf-8")
 
 
 if __name__ == "__main__":
